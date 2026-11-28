@@ -1,0 +1,573 @@
+/* ========================================
+   BASE: COLORES, TIPOGRAFÍA Y ANIMACIONES
+   Compartido por teléfono y PC
+======================================== */
+
+:root {
+  --bg: #0b0b0c;
+  --s: #161618;
+  --ink: #f5f2ec;
+  --mut: #9a968d;
+  --a: #ff2e63;
+  --b: #ff9a3c;
+  --line: #2a2a2e;
+  --grad: linear-gradient(120deg, #ff2e63, #ff9a3c);
+  --hero: radial-gradient(circle at 28% 55%, rgba(255, 46, 99, 0.3), transparent 60%);
+
+  color-scheme: dark;
+}
+
+/* ========================================
+   CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+  line-height: 1.55;
+  overflow-x: hidden;
+  animation: in 0.7s both;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* ========================================
+   ANIMACIONES
+======================================== */
+
+@keyframes in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes l {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: var(--grad);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border: 0;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px #ff2e6355;
+}
+
+.btn.o {
+  background: none;
+  border: 1.5px solid #ffffff44;
+}
+
+/* ========================================
+   TEXTOS Y COLORES
+======================================== */
+
+.logo {
+  display: block;
+}
+
+.mut {
+  color: var(--mut);
+}
+
+.k {
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--b);
+  font-weight: 700;
+}
+
+.gtxt {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.price {
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--b);
+}
+
+/* ========================================
+   TARJETAS
+======================================== */
+
+.card {
+  background: var(--s);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  text-decoration: none;
+  display: block;
+  transition:
+    transform 0.35s,
+    border-color 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #ff2e6399;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+
+.card:hover img {
+  transform: scale(1.07);
+}
+
+/* ========================================
+   ELEMENTOS CON APARICIÓN AL DESPLAZAR
+======================================== */
+
+.rv {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.8s,
+    transform 0.8s;
+}
+
+.rv.on {
+  opacity: 1;
+  transform: none;
+}
+
+/* ========================================
+   ACCESIBILIDAD
+======================================== */
+
+:focus-visible {
+  outline: 3px solid var(--b);
+  outline-offset: 3px;
+}
+
+/* ========================================
+   ANIMACIÓN DE ENTRADA
+======================================== */
+
+#sp {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: var(--bg);
+  display: grid;
+  place-items: center;
+}
+
+#sp .w {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+#sp svg {
+  width: 150px;
+  opacity: 0;
+}
+
+#sp h2 {
+  font-size: clamp(2.4rem, 11vw, 4.5rem);
+  letter-spacing: 0.3em;
+  font-weight: 300;
+  display: flex;
+  padding-left: 0.3em;
+}
+
+#sp h2 span {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: l 0.7s forwards;
+}
+
+/* VISUALIZADOR DE IMÁGENES */
+
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 98;
+  background: rgba(0, 0, 0, 0.93);
+  overflow: auto;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  padding: 56px 12px 24px;
+  animation: in 0.3s;
+}
+
+.lb img {
+  width: min(100%, 980px);
+  border-radius: 12px;
+}
+
+.lb b {
+  position: fixed;
+  top: 10px;
+  right: 18px;
+  font-size: 2.2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* MAPA */
+.map-ph {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 24px;
+  text-align: center;
+  color: var(--mut);
+}
+
+.map {
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--s);
+}
+
+.map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: invert(0.92) hue-rotate(180deg) saturate(0.75) brightness(0.95);
+}
+
+/* FOOTER */
+.f-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+.f-top p {
+  margin: 6px 0 0;
+}
+.f-social {
+  display: flex;
+  gap: 12px;
+}
+.f-social a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--s);
+  border: 1px solid var(--line);
+  transition: transform 0.25s, background 0.25s, border-color 0.25s;
+}
+.f-social a:hover {
+  background: var(--grad);
+  border-color: transparent;
+  transform: translateY(-3px);
+}
+.f-grid {
+  display: grid;
+  margin-top: 36px;
+}
+.f-h {
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--b);
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+.f-col {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+}
+.f-col a {
+  padding: 6px 0;
+  text-decoration: none;
+  color: var(--mut);
+  transition: color 0.25s, transform 0.25s;
+}
+.f-col a:hover {
+  color: var(--b);
+  transform: translateX(4px);
+}
+.f-hor p {
+  margin: 0 0 12px;
+}
+/* Sellos / logos de confianza: los tres del mismo tamaño */
+.footer-sellos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+}
+.sello {
+  width: 176px;
+  height: 112px;
+  border-radius: 16px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.sello img {
+  max-width: 80%;
+  max-height: 76px;
+  object-fit: contain;
+}
+.sello-ph {
+  color: #8a8a8a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Palabra grande de la marca y tenue + copyright */
+.f-mark {
+  margin-top: 48px;
+  text-align: center;
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  font-size: clamp(4rem, 21vw, 14rem);
+  color: transparent;
+  -webkit-text-stroke: 1px var(--line);
+  user-select: none;
+}
+.f-copy {
+  text-align: center;
+  margin: 18px 0 0;
+  font-size: 0.85rem;
+}
+
+/* Estado del local: abierto / cerrado */
+.f-open {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+.f-open::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--mut);
+}
+.f-open.si::before {
+  background: #2ee59d;
+  animation: pulso 2s infinite;
+}
+.f-open.no::before {
+  background: var(--a);
+}
+@keyframes pulso {
+  0% {
+    box-shadow: 0 0 0 0 #2ee59d88;
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 9px #2ee59d00;
+  }
+}
+.hero-open {
+  display: inline-flex;
+  align-items: center;
+  margin: 2px 0 0;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: #ffffff14;
+  border: 1px solid #ffffff26;
+  backdrop-filter: blur(6px);
+  font-size: 0.9rem;
+}
+
+/* Suscripción: bloque vistoso */
+.club {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: grid;
+  gap: 24px;
+  margin-top: 44px;
+  padding: 32px 22px;
+  border-radius: 26px;
+  background: var(--grad);
+  color: #fff;
+}
+.club::before,
+.club::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  background: #ffffff1f;
+  animation: flota 9s ease-in-out infinite alternate;
+}
+.club::before {
+  width: 260px;
+  height: 260px;
+  right: -70px;
+  top: -90px;
+}
+.club::after {
+  width: 180px;
+  height: 180px;
+  left: -50px;
+  bottom: -80px;
+  animation-delay: -4s;
+}
+@keyframes flota {
+  to {
+    transform: translate(-18px, 16px) scale(1.12);
+  }
+}
+.club-k {
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 700;
+  opacity: 0.9;
+}
+.club-t {
+  font-size: clamp(1.9rem, 7vw, 2.6rem);
+  line-height: 1.05;
+  margin: 10px 0 8px;
+}
+.club p {
+  margin: 0;
+}
+.club-bar {
+  display: flex;
+  background: #0b0b0c;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px #0000004d;
+  transition: box-shadow 0.25s;
+}
+.club-bar:focus-within {
+  box-shadow: 0 0 0 3px #fff, 0 12px 32px #0000004d;
+}
+.club-bar input {
+  flex: 1;
+  min-width: 0;
+  padding: 17px 18px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+}
+.club-bar input::placeholder {
+  color: var(--mut);
+}
+.club-bar button {
+  border: 0;
+  margin: 6px;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: #fff;
+  color: #0b0b0c;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.club-bar button:hover {
+  transform: scale(1.05);
+}
+.club .club-msg {
+  min-height: 1.4em;
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/*ANIMACION REDUCIDA*/
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .rv {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Bloque de relleno (en lugar de una imagen) */
+.gph {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, #1f1f23, #2c2c33);
+  color: var(--mut);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}

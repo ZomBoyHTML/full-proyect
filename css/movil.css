@@ -1,0 +1,274 @@
+/* TELÉFONO (hasta 899 px): una columna, nada fijo arriba */
+.bar {
+  background: var(--grad);
+  text-align: center;
+  padding: 11px 10px;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+.bar a {
+  text-decoration: none;
+  color: #fff;
+}
+header {
+  text-align: center;
+  padding: 26px 16px 4px;
+}
+.logo {
+  width: 80px;
+  margin: 0 auto 10px;
+}
+.brand {
+  font-weight: 300;
+  letter-spacing: 0.35em;
+  font-size: 1.25rem;
+  padding-left: 0.35em;
+}
+nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 14px 16px 18px;
+  scrollbar-width: none;
+}
+nav::-webkit-scrollbar {
+  display: none;
+}
+nav a {
+  flex: none;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--s);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+nav a.on {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+main {
+  padding: 0 16px 40px;
+}
+.hero {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 28px 22px;
+}
+.hero {
+  min-height: 68vh;
+}
+.bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(11, 11, 12, 0.1), rgba(11, 11, 12, 0.92)),
+    var(--hero) center/cover;
+  animation: kb 18s ease-in-out infinite alternate;
+}
+@keyframes kb {
+  to {
+    transform: scale(1.12);
+  }
+}
+.in {
+  position: relative;
+}
+.hero h1 {
+  font-size: clamp(3rem, 15vw, 4.4rem);
+  font-weight: 800;
+  margin: 10px 0 12px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.sec {
+  margin-top: 56px;
+}
+.sec h2,
+.pt {
+  font-size: 2.1rem;
+  margin: 6px 0 16px;
+}
+.pt {
+  margin-top: 28px;
+}
+.grid {
+  display: grid;
+  gap: 16px;
+}
+.card .t {
+  padding: 18px;
+}
+.card h3 {
+  font-size: 1.15rem;
+  margin: 6px 0;
+}
+.split {
+  display: grid;
+  gap: 34px;
+}
+.fan {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  aspect-ratio: 1 / 0.95;
+}
+.fan > * {
+  position: absolute;
+  width: 50%;
+  aspect-ratio: 7 / 10;
+  object-fit: cover;
+  left: 25%;
+  top: 6%;
+  border-radius: 14px;
+  box-shadow: 0 14px 40px #000a;
+  transition: transform 0.6s;
+}
+.fan > *:nth-child(1) {
+  transform: rotate(-12deg) translateX(-36%);
+}
+.fan > *:nth-child(3) {
+  transform: rotate(12deg) translateX(36%);
+}
+.fan:hover > *:nth-child(1) {
+  transform: rotate(-18deg) translateX(-46%);
+}
+.fan:hover > *:nth-child(3) {
+  transform: rotate(18deg) translateX(46%);
+}
+.panel {
+  background: var(--s);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 22px 20px;
+  margin-top: 16px;
+}
+.panel h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+.panel h3:not(:first-child) {
+  margin-top: 22px;
+}
+.panel ul {
+  padding-left: 20px;
+}
+.panel li {
+  margin: 8px 0;
+}
+.li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.gal {
+  display: grid;
+  gap: 14px;
+}
+.gal img {
+  width: 100%;
+  border-radius: 16px;
+  cursor: zoom-in;
+}
+.mid {
+  min-height: 50vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 16px;
+}
+.mid h1 {
+  font-size: 2.6rem;
+}
+footer {
+  margin-top: 40px;
+  padding: 36px 20px 48px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-size: 0.92rem;
+}
+footer p {
+  margin: 14px 0;
+}
+.fl a {
+  display: inline-block;
+  padding: 8px 10px;
+}
+
+/* HERO con el gato de la suerte (teléfono): el gato arriba, el texto debajo */
+.hero {
+  display: block;
+  padding: 0;
+  min-height: 0;
+  background: #000;
+}
+.hero .bg {
+  position: relative;
+  inset: auto;
+  aspect-ratio: 1/1;
+  animation: none;
+  background:
+    linear-gradient(180deg, transparent 62%, #000),
+    #000 var(--hero) 12% center/auto 100% no-repeat;
+}
+.hero .in {
+  padding: 0 22px 30px;
+  margin-top: -26px;
+}
+
+.map {
+  height: 340px;
+}
+
+.f-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px 14px;
+  font-size: 0.9rem;
+}
+.f-hor .f-open {
+  font-size: 0.8rem;
+}
+
+main > .club {
+  margin-top: 40px;
+}
+
+/* Sellos en una sola fila, compactos */
+.footer-sellos {
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+.footer-sellos .sello {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  height: 84px;
+  border-radius: 10px;
+}
+.sello img {
+  max-width: 78%;
+  max-height: 62px;
+}
+
+/* La palabra grande ocupa menos */
+.f-mark {
+  margin-top: 28px;
+  font-size: clamp(3.5rem, 19vw, 6rem);
+}

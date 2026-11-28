@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- INDICACIÓN: cambia el título y la descripción (aparecen en Google y en la pestaña del navegador). -->
+    <title>Carta | Tu Marca</title>
+    <meta name="description" content="Lorem ipsum dolor sit amet." />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/movil.css" media="(max-width:899.98px)" />
+    <link rel="stylesheet" href="css/escritorio.css" media="(min-width:900px)" />
+    <script src="js/config.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body data-p="carta">
+    <div id="top"></div>
+    <main>
+      <h1 class="pt">Título de la carta</h1>
+      <p class="mut">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Toca una imagen para ampliarla.</p>
+      <!-- INDICACIÓN: lista de productos en texto. Copia y pega una fila (<div class="li">) por cada producto; cambia nombre y precio. -->
+      <div class="panel">
+        <h3>Categoría uno</h3>
+        <p class="mut">Descripción corta de la categoría</p>
+        <div class="cols">
+          <div class="li"><span>Producto de ejemplo 1</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 2</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 3</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 4</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 5</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 6</span><span class="price">$0.000</span></div>
+        </div>
+        <h3>Categoría dos</h3>
+        <div class="cols">
+          <div class="li"><span>Producto de ejemplo 1</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 2</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 3</span><span class="price">$0.000</span></div>
+          <div class="li"><span>Producto de ejemplo 4</span><span class="price">$0.000</span></div>
+        </div>
+      </div>
+      <!-- INDICACIÓN: galería de imágenes de la carta. Agrega las rutas en "carta" (js/config.js). Mientras esté vacío se ven bloques de relleno. -->
+      <section class="sec">
+        <span class="k">Etiqueta</span>
+        <h2>Galería</h2>
+        <div class="gal" data-gal="carta"></div>
+      </section>
+    </main>
+    <div id="foot"></div>
+  </body>
+</html>

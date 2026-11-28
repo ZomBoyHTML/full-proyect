@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- INDICACIÓN: cambia el título y la descripción (aparecen en Google y en la pestaña del navegador). -->
+    <title>Título de la página | Tu Marca</title>
+    <meta name="description" content="Lorem ipsum dolor sit amet, descripción corta del sitio." />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/movil.css" media="(max-width:899.98px)" />
+    <link rel="stylesheet" href="css/escritorio.css" media="(min-width:900px)" />
+    <link rel="stylesheet" href="css/blog.css" />
+    <script src="js/config.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body data-p="index">
+    <div id="top"></div>
+    <main>
+      <!-- INDICACIÓN: sección principal. El nombre y la dirección salen de js/config.js. Cambia el eslogan y la frase. -->
+      <section class="hero">
+        <div class="bg"></div>
+        <div class="in">
+          <span class="k">Eslogan corto · Lorem ipsum</span>
+          <h1><span data-nombre>TU MARCA</span><br /><span class="gtxt" data-dir>tu dirección</span></h1>
+          <!-- INDICACIÓN: este texto se rellena solo con el horario de config.js (Abierto ahora / Cerrado). Bórralo si no lo necesitas. -->
+          <p class="f-open hero-open" data-abierto></p>
+          <div class="row">
+            <a class="btn" href="#" data-pedir>BOTÓN PRINCIPAL</a>
+            <a class="btn o" href="carta.html">Botón secundario</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INDICACIÓN: bloque de suscripción. Funciona si completas "formulario" en js/config.js. Cambia los textos. -->
+      <form class="club" id="club" novalidate>
+        <div>
+          <span class="club-k">Etiqueta · Lorem</span>
+          <h3 class="club-t">Título de la suscripción</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div>
+          <div class="club-bar">
+            <input name="email" type="email" required autocomplete="email" placeholder="tu@correo.com" aria-label="Tu correo" />
+            <button type="submit">Unirme →</button>
+          </div>
+          <p class="club-msg" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <!-- INDICACIÓN: texto + tres tarjetas de relleno. Para usar imágenes reales, cambia cada <span class="gph"> por <img src="img/tu-foto.jpg" alt="" /> -->
+      <section class="sec split">
+        <div>
+          <span class="k">Etiqueta</span>
+          <h2>Título de sección</h2>
+          <p class="mut">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <a class="btn" href="carta.html">BOTÓN</a>
+        </div>
+        <div class="fan">
+          <span class="gph">Imagen</span><span class="gph">Imagen</span><span class="gph">Imagen</span>
+        </div>
+      </section>
+
+      <!-- INDICACIÓN: mapa. Pega la URL de incrustación en "mapa" (js/config.js) y el enlace de ruta en "ruta". -->
+      <section class="sec">
+        <span class="k">Dirección · Lorem</span>
+        <h2>Título del mapa</h2>
+        <div class="map" data-mapa></div>
+        <div class="row"><a class="btn" href="#" data-ruta>Cómo llegar</a></div>
+      </section>
+
+      <!-- INDICACIÓN: las 3 últimas entradas del blog salen de js/config.js (posts). -->
+      <section class="sec bs">
+        <h2>Blog</h2>
+        <div class="blist" data-blog="3"></div>
+        <p><a class="btn o" href="blog.html">Ver todo</a></p>
+      </section>
+    </main>
+    <div id="foot"></div>
+  </body>
+</html>
